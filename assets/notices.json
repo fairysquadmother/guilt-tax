@@ -15,7 +15,13 @@
    ],
    "reassurance": "This notice is a question, not a bill — the IRS is asking for a return or an explanation, and nothing is being collected from you because of it.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp59-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP59 means the IRS has no record of a tax return for a prior year and is asking you to file it or explain. A question, not a bill — here's what to do.",
+   "seq_prev": [],
+   "seq_next": [
+    "CP516"
+   ],
+   "seq_note": "CP59 is the first letter about an unfiled return. If nothing is filed, CP516 and CP518 follow, and after that the IRS may calculate the year for you (CP2566, then CP3219N)."
   },
   {
    "code": "CP516",
@@ -31,7 +37,15 @@
    ],
    "reassurance": "This follow-up repeats the earlier request, and the IRS page attaches no enforcement action to it.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp516-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP516 is a follow-up reminder that a prior-year return is still missing. What it means, what Form 15103 is for, and the calmest way to respond.",
+   "seq_prev": [
+    "CP59"
+   ],
+   "seq_next": [
+    "CP518"
+   ],
+   "seq_note": "CP516 follows CP59 and precedes CP518, the final reminder. Filing at this stage keeps your deductions in the math — the IRS's version won't include them."
   },
   {
    "code": "CP518",
@@ -46,7 +60,15 @@
    ],
    "reassurance": "Even this final reminder mentions no levy or lien — filing your own return now keeps the numbers in your hands.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp518-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP518 is the final reminder for an unfiled return — after it, the IRS may calculate your tax for you. What that means and how to keep the math yours.",
+   "seq_prev": [
+    "CP516"
+   ],
+   "seq_next": [
+    "CP2566"
+   ],
+   "seq_note": "CP518 is the last reminder. The usual next step is CP2566 — the IRS's own calculation of your tax, built without your deductions."
   },
   {
    "code": "CP63",
@@ -62,7 +84,11 @@
    ],
    "reassurance": "The refund is held, not gone — the IRS states it releases the hold once the past-due returns are in or you've shown none were needed.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp63-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP63 means your refund is on hold because other years look unfiled. The money isn't gone — here's what releases it and what to do next.",
+   "seq_prev": [],
+   "seq_next": [],
+   "seq_note": "CP63 travels with the unfiled-return sequence: the hold releases when the missing returns (the CP59 family) are resolved."
   },
   {
    "code": "CP80",
@@ -77,7 +103,11 @@
    ],
    "reassurance": "A CP80 generally concerns money credited to your side of the ledger — the request is for a return, not a payment.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp80-notice",
-   "verified": false
+   "verified": false,
+   "short_summary": "IRS CP80 means the IRS has payments credited to you but no return to match them. Often money in your favor — file the return to claim it.",
+   "seq_prev": [],
+   "seq_next": [],
+   "seq_note": "CP80 is a cousin of CP59: the IRS has money credited for a year with no return. Filing the return is what settles it — often in your favor."
   },
   {
    "code": "CP2566",
@@ -93,7 +123,18 @@
    ],
    "reassurance": "This is a proposal rather than a final bill — filing your own return may reduce the amount due, because the IRS's version claims nothing on your behalf.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp2566-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP2566 means the IRS calculated your tax for you, without your deductions. Filing your real return usually lowers the number — here's how.",
+   "aliases": [
+    "CP2566R"
+   ],
+   "seq_prev": [
+    "CP518"
+   ],
+   "seq_next": [
+    "CP3219N"
+   ],
+   "seq_note": "CP2566 follows the reminder letters. If it's not answered, CP3219N — the 90-day Notice of Deficiency — is usually next, and that one has a firm clock."
   },
   {
    "code": "CP3219N",
@@ -109,7 +150,17 @@
    ],
    "reassurance": "Inside the 90 days every option is still open — filing your own return, with the deductions the IRS couldn't claim for you, often resolves this without court at all.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp3219n-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP3219N is a 90-day Notice of Deficiency for an unfiled year. The deadline is real and firm — what it means and exactly what to do now.",
+   "aliases": [
+    "90DAYLETTER",
+    "3219N"
+   ],
+   "seq_prev": [
+    "CP2566"
+   ],
+   "seq_next": [],
+   "seq_note": "CP3219N is the end of the unfiled-return sequence: a 90-day window that doesn't extend. Filing your own return is still the move that corrects the math."
   },
   {
    "code": "CP2000",
@@ -125,7 +176,11 @@
    ],
    "reassurance": "In the IRS's own words, this notice isn't a bill — it's a proposed change you're allowed to answer, correct, or contest.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp2000-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP2000 proposes changes because reported income doesn't match your return. It's a proposal, not a bill — how to agree, disagree, or correct it.",
+   "seq_prev": [],
+   "seq_next": [],
+   "seq_note": "CP2000 stands apart from the unfiled-return letters — it's about a filed return that doesn't match reported income, and it's a proposal you can answer."
   },
   {
    "code": "CP49",
@@ -141,7 +196,11 @@
    ],
    "reassurance": "If only part of your refund was used, the IRS says the rest comes to you as a check within three weeks, as long as you owe no other debts it must collect.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp49-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP49 means your refund was applied to a tax debt from another year. What it covers, what's left, and what to check before assuming the worst.",
+   "seq_prev": [],
+   "seq_next": [],
+   "seq_note": "CP49 stands alone: it reports that a refund was applied to an existing balance, and the remaining figures on it show what's left on each side."
   },
   {
    "code": "CP14",
@@ -157,7 +216,13 @@
    ],
    "reassurance": "Nothing is being taken from you here — this is the first bill, and paying in full by its date keeps interest out of the picture entirely.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp14-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP14 is the first bill for a balance due — not a collection action. The date that matters, payment-plan options, and what happens if you wait.",
+   "seq_prev": [],
+   "seq_next": [
+    "CP501"
+   ],
+   "seq_note": "CP14 is the first letter about a balance. If it goes unanswered, CP501, CP503, and CP504 usually follow, in that order — each one a step up, none of them yet a levy."
   },
   {
    "code": "CP501",
@@ -173,7 +238,15 @@
    ],
    "reassurance": "The IRS calls this notice a reminder — a federal tax lien is something its page describes as a possible next step if the letter goes unanswered, not something this letter does.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp501-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP501 is a reminder that a tax balance is unpaid. Where it sits in the sequence of letters, the real urgency, and the options that stop it.",
+   "seq_prev": [
+    "CP14"
+   ],
+   "seq_next": [
+    "CP503"
+   ],
+   "seq_note": "CP501 usually follows CP14 and precedes CP503. There is still room on this ladder, and payment plans stop the climb at any rung."
   },
   {
    "code": "CP503",
@@ -189,7 +262,15 @@
    ],
    "reassurance": "A payment plan remains fully available at this stage, and arranging one is the ordinary way balances like this get resolved.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp503-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP503 is the second reminder about an unpaid balance — the ladder is climbing. What it means and how to stop the next, sharper letters.",
+   "seq_prev": [
+    "CP501"
+   ],
+   "seq_next": [
+    "CP504"
+   ],
+   "seq_note": "CP503 follows CP501; CP504, the Notice of Intent to Levy, is usually next. This is a good rung to act from — options are still fully open."
   },
   {
    "code": "CP504",
@@ -205,7 +286,16 @@
    ],
    "reassurance": "A state tax refund is what this notice reaches; before wages or bank accounts can be levied, the IRS must send a further notice with the right to a hearing — and acting now can stop the process before anything is taken.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp504-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP504 is a Notice of Intent to Levy — the IRS can take your state refund, not yet your wages. The real deadline and what to do now.",
+   "seq_prev": [
+    "CP503"
+   ],
+   "seq_next": [
+    "LT11",
+    "CP90"
+   ],
+   "seq_note": "CP504 follows CP503. If it's ignored, the final notices — LT11 or CP90, which carry hearing rights and real levy power — are usually next."
   },
   {
    "code": "LT11",
@@ -221,7 +311,22 @@
    ],
    "reassurance": "Nothing has been seized — this letter is the required warning, and responding within its window preserves your right to a hearing before any levy.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-lt11-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS LT11 (Letter 1058) is a Final Notice of Intent to Levy with 30 days to request a hearing. Rights that pause collection — use them in time.",
+   "aliases": [
+    "LETTER1058",
+    "LT1058",
+    "1058"
+   ],
+   "aka": {
+    "title": " (Letter 1058)",
+    "line": "This notice is also printed as Letter 1058 — the same final notice under its letterhead name."
+   },
+   "seq_prev": [
+    "CP504"
+   ],
+   "seq_next": [],
+   "seq_note": "LT11 typically arrives after CP504. It is the last letter before levy, and the 30-day hearing request is the right that pauses everything."
   },
   {
    "code": "CP90",
@@ -237,7 +342,13 @@
    ],
    "reassurance": "A levy has not happened yet — this notice exists precisely to give you a formal chance to be heard before one does.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp90-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP90 is a Final Notice of Intent to Levy with Collection Due Process rights — 30 days to request a hearing. What it means and what to do first.",
+   "seq_prev": [
+    "CP504"
+   ],
+   "seq_next": [],
+   "seq_note": "CP90 typically arrives after CP504. It is the final notice before levy; the 30-day Collection Due Process request is the lever that matters."
   },
   {
    "code": "CP523",
@@ -253,7 +364,14 @@
    ],
    "reassurance": "The IRS's own page says to contact it right away to see if you can reinstate the agreement — possibly with a fee — so a default at this stage is usually recoverable.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-cp523-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS CP523 means your installment agreement is in default and may be terminated. How to catch it before it lapses and what happens if it does.",
+   "seq_prev": [],
+   "seq_next": [
+    "LT11",
+    "CP90"
+   ],
+   "seq_note": "CP523 means a payment plan is in default. If the plan terminates and the balance stands, the final levy notices (LT11 or CP90) can follow."
   },
   {
    "code": "LT16",
@@ -269,7 +387,14 @@
    ],
    "reassurance": "The consequences this letter describes are conditional — filing what's missing and arranging payment is the path the IRS itself lays out for staying clear of them.",
    "source_url": "https://www.irs.gov/individuals/understanding-your-lt16-notice",
-   "verified": true
+   "verified": true,
+   "short_summary": "IRS LT16 asks about unfiled returns or unpaid balances before enforcement escalates. What it means and the order to handle things in.",
+   "seq_prev": [],
+   "seq_next": [
+    "LT11",
+    "CP90"
+   ],
+   "seq_note": "LT16 is a catch-up request before enforcement sharpens. Responding here usually prevents the final notices (LT11, CP90) from ever being printed."
   }
  ]
 }

@@ -35,3 +35,23 @@
 Not a tax firm, law firm, or accounting practice. No affiliation with the IRS.
 General education only; a CPA or Enrolled Agent should confirm anything
 situation-specific.
+
+## Notice pages
+
+- [IRS CP59](https://guilt.tax/notices/cp59.html): IRS CP59 means the IRS has no record of a tax return for a prior year and is asking you to file it or explain
+- [IRS CP516](https://guilt.tax/notices/cp516.html): IRS CP516 is a follow-up reminder that a prior-year return is still missing
+- [IRS CP518](https://guilt.tax/notices/cp518.html): IRS CP518 is the final reminder for an unfiled return
+- [IRS CP63](https://guilt.tax/notices/cp63.html): IRS CP63 means your refund is on hold because other years look unfiled
+- [IRS CP80](https://guilt.tax/notices/cp80.html): IRS CP80 means the IRS has payments credited to you but no return to match them
+- [IRS CP2566](https://guilt.tax/notices/cp2566.html): IRS CP2566 means the IRS calculated your tax for you, without your deductions
+- [IRS CP3219N](https://guilt.tax/notices/cp3219n.html): IRS CP3219N is a 90-day Notice of Deficiency for an unfiled year
+- [IRS CP2000](https://guilt.tax/notices/cp2000.html): IRS CP2000 proposes changes because reported income doesn't match your return
+- [IRS CP49](https://guilt.tax/notices/cp49.html): IRS CP49 means your refund was applied to a tax debt from another year
+- [IRS CP14](https://guilt.tax/notices/cp14.html): IRS CP14 is the first bill for a balance due
+- [IRS CP501](https://guilt.tax/notices/cp501.html): IRS CP501 is a reminder that a tax balance is unpaid
+- [IRS CP503](https://guilt.tax/notices/cp503.html): IRS CP503 is the second reminder about an unpaid balance
+- [IRS CP504](https://guilt.tax/notices/cp504.html): IRS CP504 is a Notice of Intent to Levy
+- [IRS LT11](https://guilt.tax/notices/lt11.html): IRS LT11 (Letter 1058) is a Final Notice of Intent to Levy with 30 days to request a hearing
+- [IRS CP90](https://guilt.tax/notices/cp90.html): IRS CP90 is a Final Notice of Intent to Levy with Collection Due Process rights
+- [IRS CP523](https://guilt.tax/notices/cp523.html): IRS CP523 means your installment agreement is in default and may be terminated
+- [IRS LT16](https://guilt.tax/notices/lt16.html): IRS LT16 asks about unfiled returns or unpaid balances before enforcement escalates

@@ -37,12 +37,98 @@
       <input type="text" id="n-code" placeholder="CP59, CP504, LT11…" autocomplete="off" autocapitalize="characters">
       <div class="hint">Printed in the corner of the letter, usually as "Notice CP___" or "Letter ___".</div>
     </div>
-    <div id="n-result"></div>
+    <div id="n-result" aria-live="polite"></div>
   </div>
 
   <section>
     <h2>Or browse the common ones</h2>
-    <div class="notice-grid" id="n-grid"></div>
+    <div class="notice-grid" id="n-grid"><!-- GRID:START -->
+      <a class="notice-card" href="notices/cp59.html">
+        <span class="n-code">CP59</span>
+        <span class="n-what">We have no record that you filed your prior year personal tax return.</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp516.html">
+        <span class="n-code">CP516</span>
+        <span class="n-what">We sent you a previous notice; we still don&#x27;t have any record that you filed your prior year tax returns.</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp518.html">
+        <span class="n-code">CP518</span>
+        <span class="n-what">This is your final reminder; we still don&#x27;t have a record that you filed your prior year tax returns.</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp63.html">
+        <span class="n-code">CP63</span>
+        <span class="n-what">We&#x27;re holding your refund because our records show you still haven&#x27;t filed one or more tax returns.</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp80.html">
+        <span class="n-code">CP80</span>
+        <span class="n-what">We credited payments to your tax account, but we haven&#x27;t received a return for that tax year.</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp2566.html">
+        <span class="n-code">CP2566</span>
+        <span class="n-what">We didn&#x27;t receive your tax return, so we calculated your tax, penalty and interest for you</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp3219n.html">
+        <span class="n-code">CP3219N</span>
+        <span class="n-what">Notice of Deficiency (90-day letter): we didn&#x27;t receive your return and calculated your tax, penalty and interest</span>
+        <span class="urgency act-now">Real deadline</span>
+      </a>
+      <a class="notice-card" href="notices/cp2000.html">
+        <span class="n-code">CP2000</span>
+        <span class="n-what">The income or payment information we have on file doesn&#x27;t match your return; we&#x27;re proposing changes</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp49.html">
+        <span class="n-code">CP49</span>
+        <span class="n-what">We used all or part of your refund to pay a tax debt</span>
+        <span class="urgency routine">Routine</span>
+      </a>
+      <a class="notice-card" href="notices/cp14.html">
+        <span class="n-code">CP14</span>
+        <span class="n-what">You owe money on unpaid taxes</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp501.html">
+        <span class="n-code">CP501</span>
+        <span class="n-what">A reminder that you owe a balance on one of your tax accounts</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp503.html">
+        <span class="n-code">CP503</span>
+        <span class="n-what">Second reminder that you still owe a balance on one of your tax accounts</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+      <a class="notice-card" href="notices/cp504.html">
+        <span class="n-code">CP504</span>
+        <span class="n-what">Notice of Intent to Levy (Internal Revenue Code section 6331(d)) — the IRS hasn&#x27;t received payment on your unpaid balance</span>
+        <span class="urgency act-now">Real deadline</span>
+      </a>
+      <a class="notice-card" href="notices/lt11.html">
+        <span class="n-code">LT11 (Letter 1058)</span>
+        <span class="n-what">We haven&#x27;t received your payment of overdue taxes and intend to seize your property or rights to property — contact us immediately</span>
+        <span class="urgency act-now">Real deadline</span>
+      </a>
+      <a class="notice-card" href="notices/cp90.html">
+        <span class="n-code">CP90</span>
+        <span class="n-what">We intend to levy certain assets for unpaid taxes and are informing you of your right to a Collection Due Process hearing</span>
+        <span class="urgency act-now">Real deadline</span>
+      </a>
+      <a class="notice-card" href="notices/cp523.html">
+        <span class="n-code">CP523</span>
+        <span class="n-what">Notice of intent to terminate your installment agreement and seize (levy) your assets</span>
+        <span class="urgency act-now">Real deadline</span>
+      </a>
+      <a class="notice-card" href="notices/lt16.html">
+        <span class="n-code">LT16</span>
+        <span class="n-what">We&#x27;re trying to collect unpaid taxes from you and/or our files show we&#x27;re missing tax returns from you</span>
+        <span class="urgency soon">Respond soon</span>
+      </a>
+    <!-- GRID:END --></div>
   </section>
 
   <div class="sources" id="n-sources"></div>
@@ -50,7 +136,7 @@
 
 <footer class="site">
   <div class="wrap">
-    <p><strong>What this is.</strong> Educational plain-English summaries of official IRS notices — not tax, legal, or accounting advice. Your specific letter controls: its dates and instructions override any general description here.</p>
+    <p><strong>What this is.</strong> Educational plain-English summaries of official IRS notices — not tax, legal, or accounting advice. Your specific letter controls: its dates and instructions override any general description here. For enforcement notices and large balances, a CPA or Enrolled Agent earns their fee — and if money is tight, <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener">Low Income Taxpayer Clinics</a> and the Taxpayer Advocate Service help for free.</p>
     <p><strong>How it's maintained.</strong> This site is built and maintained by an AI system. Each notice entry links to the IRS's own explanation page and shows when it was last checked — check our work, please.</p>
     <p><strong>Privacy.</strong> No accounts, nothing transmitted, nothing stored.</p>
   </div>
@@ -61,25 +147,21 @@
 let CATALOG = [];
 
 fetch("assets/notices.json").then((r) => r.json()).then((data) => {
-  CATALOG = data.entries;
-  const grid = document.getElementById("n-grid");
-  grid.innerHTML = CATALOG.map((n) => `
-    <a class="notice-card" href="notices/${n.code.toLowerCase()}.html">
-      <span class="n-code">${esc(n.code)}</span>
-      <span class="n-what">${esc(n.title_official)}</span>
-      <span class="urgency ${n.urgency}">${n.urgency === "act-now" ? "Real deadline" : n.urgency === "soon" ? "Respond soon" : "Routine"}</span>
-    </a>`).join("");
+  CATALOG = data.entries; // the grid itself is static HTML, generated from the same file
   document.getElementById("n-sources").innerHTML = `
     <p>Each entry is summarized from the IRS's own notice-explanation page, last checked <span class="vdate">${esc(data.verified_date)}</span>. The linked IRS page and your actual letter are always the authority.</p>`;
 });
 
 const input = document.getElementById("n-code");
 const result = document.getElementById("n-result");
+function norm(s) { return String(s).toUpperCase().replace(/[^A-Z0-9]/g, ""); }
 input.addEventListener("input", () => {
-  const q = input.value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+  let q = norm(input.value.trim());
+  q = q.replace(/^(?:NOTICE|LETTER|IRS)+/, "");
   if (q.length < 3) { result.innerHTML = ""; return; }
-  const hit = CATALOG.find((n) => n.code.replace(/[^A-Z0-9]/g, "") === q)
-    || CATALOG.find((n) => n.code.replace(/[^A-Z0-9]/g, "").startsWith(q));
+  const names = (n) => [n.code, ...(n.aliases || [])].map(norm);
+  const hit = CATALOG.find((n) => names(n).some((a) => a === q))
+    || CATALOG.find((n) => names(n).some((a) => a.startsWith(q)));
   if (!hit) {
     result.innerHTML = `<div class="callout plain">That code isn't in our catalog yet. The IRS keeps a <a href="https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter" rel="noopener">full index of every notice</a> — and if your letter mentions a deadline, levy, or court, treat it as time-sensitive and consider professional help promptly.</div>`;
     return;

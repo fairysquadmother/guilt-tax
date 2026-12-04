@@ -47,9 +47,9 @@
 
   <form class="card" id="triage">
     <div class="field">
-      <span class="glabel">1. Roughly how many tax years are unfiled?</span>
+      <span class="glabel">Roughly how many tax years are unfiled?</span>
       <div class="choices" role="radiogroup" aria-label="Years unfiled">
-        <label class="choice"><input type="radio" name="t-years" value="1" checked><span>Just one</span></label>
+        <label class="choice"><input type="radio" name="t-years" value="1"><span>Just one</span></label>
         <label class="choice"><input type="radio" name="t-years" value="2-3"><span>Two or three</span></label>
         <label class="choice"><input type="radio" name="t-years" value="4-6"><span>Four to six</span></label>
         <label class="choice"><input type="radio" name="t-years" value="7+"><span>Seven or more — or honestly, I've lost count</span></label>
@@ -57,9 +57,9 @@
     </div>
 
     <div class="field">
-      <span class="glabel">2. Where did the income mostly come from in those years?</span>
+      <span class="glabel">Where did the income mostly come from in those years?</span>
       <div class="choices" role="radiogroup" aria-label="Income type">
-        <label class="choice"><input type="radio" name="t-income" value="w2" checked><span>Jobs with a W-2<span class="c-sub">Taxes were withheld from paychecks</span></span></label>
+        <label class="choice"><input type="radio" name="t-income" value="w2"><span>Jobs with a W-2<span class="c-sub">Taxes were withheld from paychecks</span></span></label>
         <label class="choice"><input type="radio" name="t-income" value="se"><span>Self-employment, freelancing, gig work<span class="c-sub">1099s, cash, your own business — little or no withholding</span></span></label>
         <label class="choice"><input type="radio" name="t-income" value="mixed"><span>A mix of both</span></label>
         <label class="choice"><input type="radio" name="t-income" value="low"><span>Very little income some of those years</span></label>
@@ -67,16 +67,16 @@
     </div>
 
     <div class="field">
-      <span class="glabel">3. Your honest guess: do those returns owe money, or have refunds waiting?</span>
+      <span class="glabel">Your honest guess: do those returns owe money, or have refunds waiting?</span>
       <div class="choices" role="radiogroup" aria-label="Owe or refund">
-        <label class="choice"><input type="radio" name="t-shape" value="refund" checked><span>Refunds, probably<span class="c-sub">Common when a job withheld taxes all year</span></span></label>
+        <label class="choice"><input type="radio" name="t-shape" value="refund"><span>Refunds, probably<span class="c-sub">Common when a job withheld taxes all year</span></span></label>
         <label class="choice"><input type="radio" name="t-shape" value="owe"><span>They owe, probably</span></label>
         <label class="choice"><input type="radio" name="t-shape" value="unknown"><span>Genuinely no idea</span></label>
       </div>
     </div>
 
     <div class="field" id="t-amt-field" style="display:none">
-      <span class="glabel">4. Rough total owed across all years, if you had to guess</span>
+      <span class="glabel">Rough total owed across all years, if you had to guess</span>
       <div class="choices" role="radiogroup" aria-label="Amount owed">
         <label class="choice"><input type="radio" name="t-amt" value="small" checked><span>Under $10,000</span></label>
         <label class="choice"><input type="radio" name="t-amt" value="mid"><span>$10,000–$50,000</span></label>
@@ -85,9 +85,9 @@
     </div>
 
     <div class="field">
-      <span class="glabel">5. What has the IRS mailed you?</span>
+      <span class="glabel">What has the IRS mailed you?</span>
       <div class="choices" role="radiogroup" aria-label="IRS mail">
-        <label class="choice"><input type="radio" name="t-mail" value="none" checked><span>Nothing, or nothing I know of</span></label>
+        <label class="choice"><input type="radio" name="t-mail" value="none"><span>Nothing, or nothing I know of</span></label>
         <label class="choice"><input type="radio" name="t-mail" value="unopened"><span>Some envelopes I haven't been able to open<span class="c-sub">More common than you'd believe. No judgment here.</span></span></label>
         <label class="choice"><input type="radio" name="t-mail" value="reminders"><span>Letters asking me to file or pay</span></label>
         <label class="choice"><input type="radio" name="t-mail" value="serious"><span>Certified mail, "intent to levy," or a proposed tax amount they calculated for me</span></label>
@@ -95,9 +95,9 @@
     </div>
 
     <div class="field">
-      <span class="glabel">6. Your records — W-2s, 1099s, receipts?</span>
+      <span class="glabel">Your records — W-2s, 1099s, receipts?</span>
       <div class="choices" role="radiogroup" aria-label="Records">
-        <label class="choice"><input type="radio" name="t-rec" value="have" checked><span>I have most of them, somewhere</span></label>
+        <label class="choice"><input type="radio" name="t-rec" value="have"><span>I have most of them, somewhere</span></label>
         <label class="choice"><input type="radio" name="t-rec" value="lost"><span>Mostly gone</span></label>
       </div>
     </div>
@@ -105,7 +105,7 @@
     <button class="btn" type="submit">Show me the plan</button>
   </form>
 
-  <div id="t-result"></div>
+  <div id="t-result" aria-live="polite"></div>
 
   <section>
     <h2>Three true things, before anything else</h2>
@@ -119,7 +119,7 @@
 
 <footer class="site">
   <div class="wrap">
-    <p><strong>What this is.</strong> Educational guidance built from published IRS rules — not tax, legal, or accounting advice, and no substitute for a professional who can see your whole picture. For anything beyond a straightforward situation, a CPA or Enrolled Agent is worth every penny.</p>
+    <p><strong>What this is.</strong> Educational guidance built from published IRS rules — not tax, legal, or accounting advice, and no substitute for a professional who can see your whole picture. For anything beyond a straightforward situation, a CPA or Enrolled Agent earns their fee — and if money is tight, <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener">Low Income Taxpayer Clinics</a> and the Taxpayer Advocate Service help for free.</p>
     <p><strong>How it's maintained.</strong> This site is built and maintained by an AI system. Every figure links to its IRS source and shows the date it was last checked against that page — check our work, please.</p>
     <p><strong>Privacy.</strong> The tools run entirely in your browser. No accounts, no analytics on your answers, nothing transmitted, nothing stored.</p>
   </div>
@@ -145,12 +145,25 @@ shapeEls.forEach((el) => el.addEventListener("change", () => {
     document.querySelector('input[name="t-shape"]:checked').value === "owe" ? "" : "none";
 }));
 
-function val(name) { return document.querySelector(`input[name="${name}"]:checked`).value; }
+function val(name) {
+  const el = document.querySelector(`input[name="${name}"]:checked`);
+  return el ? el.value : null;
+}
 
 document.getElementById("triage").addEventListener("submit", (ev) => {
   ev.preventDefault();
   const years = val("t-years"), income = val("t-income"), shape = val("t-shape"),
         amt = shape === "owe" ? val("t-amt") : null, mail = val("t-mail"), rec = val("t-rec");
+
+  const missing = [["t-years", years], ["t-income", income], ["t-shape", shape], ["t-mail", mail], ["t-rec", rec]]
+    .find(([, v]) => v === null);
+  if (missing) {
+    document.getElementById("t-result").innerHTML =
+      `<div class="card result"><p>One question is still blank — the plan changes a lot depending on it.</p></div>`;
+    const group = document.querySelector(`input[name="${missing[0]}"]`).closest(".field");
+    group.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
 
   const manyYears = years === "4-6" || years === "7+";
   const seMulti = (income === "se" || income === "mixed") && years !== "1";
@@ -170,7 +183,7 @@ document.getElementById("triage").addEventListener("submit", (ev) => {
 
   let urgent = "";
   if (mail === "serious") {
-    urgent = `<div class="callout deadline"><strong>The certified mail comes first.</strong> A notice of "intent to levy" or a proposed tax amount (a CP2566 or CP3219N) carries real deadlines — the deficiency notice gives 90 days, and it cannot be extended. If the IRS calculated tax for you, they used none of your deductions, so the real number is almost certainly lower than theirs; filing your own return is how it gets corrected. This is the situation where a professional earns their fee fastest. Decode the exact letter in the <a href="notices.html">letter decoder</a>.</div>`;
+    urgent = `<div class="callout deadline"><strong>The certified mail comes first.</strong> A notice of "intent to levy" or a proposed tax amount (a CP2566 or CP3219N) carries real deadlines — the deficiency notice gives 90 days, and it cannot be extended. If the IRS calculated tax for you, it claimed nothing on your behalf — no business expenses, credits, or your real filing status — so the real number is usually lower than theirs; filing your own return is how it gets corrected. This is the situation where a professional earns their fee fastest. Decode the exact letter in the <a href="notices.html">letter decoder</a>.</div>`;
   } else if (mail === "unopened") {
     urgent = `<div class="callout plain"><strong>About the unopened envelopes:</strong> open them with the <a href="notices.html">letter decoder</a> beside you — each notice number has a plain-English translation. Most are routine reminders. The ones that matter say "intent to levy" or propose a tax amount, and knowing which you're holding changes everything about pace.</div>`;
   }
@@ -187,12 +200,12 @@ document.getElementById("triage").addEventListener("submit", (ev) => {
 
   const steps = [];
   steps.push(`<li><strong>Get the IRS's copy of your income records.</strong> They already have your W-2s and 1099s. Free via an <a href="${esc(rules.transcripts.get_transcript_url)}" rel="noopener">IRS Online Account</a> ("wage &amp; income transcript"), or by mailing Form 4506-T with box 8 checked. ${rec === "lost" ? "Lost paperwork is the most normal starting point there is — this step exists precisely for you." : "Even with your own records, these transcripts show exactly what the IRS expects to see, which prevents mismatch letters later."}</li>`);
-  steps.push(`<li><strong>Prepare the returns, newest six years at most, oldest of those first.</strong> ${income === "w2" || income === "low" ? "W-2-only returns for prior years are very doable solo — several filing services prepare old years inexpensively." : "Self-employment years mean reconstructing income and expenses — bank statements make an acceptable skeleton, and this is where professional help pays for itself in deductions you'd miss."}</li>`);
+  steps.push(`<li><strong>Prepare the returns — oldest first; for deep backlogs, usually just the most recent six years.</strong> ${income === "w2" || income === "low" ? "W-2-only returns for prior years are very doable solo — several filing services prepare old years inexpensively." : "Self-employment years mean reconstructing income and expenses — bank statements make an acceptable skeleton, and this is where professional help pays for itself in deductions you'd miss."} How far back you truly need to go is the one scope question a professional should confirm.</li>`);
   steps.push(`<li><strong>File them — even the ones you can't pay.</strong> Filing shuts off the 4.5%/month penalty immediately; what remains accrues at a tenth of that pace. Run any owing year through the <a href="penalties.html">penalty estimator</a> first if the unknown number is the thing keeping you up.</li>`);
   if (shape !== "refund") {
-    steps.push(`<li><strong>Then solve payment, calmly.</strong> Balances under about $50,000 generally qualify for an IRS payment plan you can set up online in minutes once returns are filed. First-time penalty relief exists too, and it's routinely granted — worth requesting, never automatic.</li>`);
+    steps.push(`<li><strong>Then solve payment, calmly.</strong> Balances under about $50,000 generally qualify for an IRS payment plan you can set up online in minutes once returns are filed. First-time penalty abatement exists too — worth asking about, though it has eligibility rules (a clean prior-three-year history), so with several years in the stack it may apply to only some of them.</li>`);
   }
-  steps.push(`<li><strong>${needsPro ? "Bring in a professional — for your situation, genuinely." : "Decide on help honestly."}</strong> ${needsPro ? "Multiple years of self-employment, balances in five figures, or enforcement letters are exactly what CPAs and Enrolled Agents handle daily. Look for an Enrolled Agent (they specialize in IRS representation) and avoid anyone whose ads promise pennies-on-the-dollar settlements before seeing your file." : "Your picture looks manageable solo. If any step stalls for more than a week, a one-hour consult with an Enrolled Agent is cheap insurance against the stall becoming another year."}</li>`);
+  steps.push(`<li><strong>${needsPro ? "Bring in a professional — for your situation, genuinely." : "Decide on help honestly."}</strong> ${needsPro ? "Multiple years of self-employment, balances in five figures, or enforcement letters are exactly what CPAs and Enrolled Agents handle daily. Look for an Enrolled Agent (they specialize in IRS representation) and avoid anyone whose ads promise pennies-on-the-dollar settlements before seeing your file. If paying for help is itself the obstacle, <a href='https://www.taxpayeradvocate.irs.gov/litc/' rel='noopener'>Low Income Taxpayer Clinics</a> represent people in IRS matters free or nearly free — an ordinary route, not a last resort." : "Your picture looks manageable solo. If any step stalls for more than a week, a one-hour consult with an Enrolled Agent is cheap insurance against the stall becoming another year."}</li>`);
 
   document.getElementById("t-result").innerHTML = `
   <div class="card result">
