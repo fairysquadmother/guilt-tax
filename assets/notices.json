@@ -1,0 +1,275 @@
+{
+ "verified_date": "2026-12-04",
+ "entries": [
+  {
+   "code": "CP59",
+   "title_official": "We have no record that you filed your prior year personal tax return.",
+   "plain_meaning": "The IRS looked for a return from you for one tax year and didn't find one, so it's writing to ask. It wants you to file that return or explain why you weren't required to — nothing has been assessed against you, and this letter doesn't start collection.",
+   "urgency": "soon",
+   "deadline": "No fixed date is given. The IRS asks you to file or respond right away, and it notes that strict time limits apply to claiming any refund or credits for that year.",
+   "what_to_do": [
+    "File the return for that year as soon as you reasonably can — if you owe, penalties and interest keep accruing until you file and pay, so sooner costs less.",
+    "If you weren't required to file, complete Form 15103 (it comes with the notice) to explain why.",
+    "If you filed more than eight weeks ago, check that the name, Social Security number, and tax year on your copy match the notice, then mail a signed, dated copy to the address shown.",
+    "If you filed within the last eight weeks, no response is needed."
+   ],
+   "reassurance": "This notice is a question, not a bill — the IRS is asking for a return or an explanation, and nothing is being collected from you because of it.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp59-notice",
+   "verified": true
+  },
+  {
+   "code": "CP516",
+   "title_official": "We sent you a previous notice; we still don't have any record that you filed your prior year tax returns.",
+   "plain_meaning": "An earlier letter about an unfiled return went out, and the IRS still hasn't received anything, so it's following up. The request hasn't changed: file the return, or use Form 15103 to explain why you don't have to. No new charge comes with this letter.",
+   "urgency": "soon",
+   "deadline": "No specific date is given; the IRS asks you to file immediately.",
+   "what_to_do": [
+    "File the missing return with Form 15103 attached, explaining why it's late or that you already filed. Returns for the two most recent prior years can still be e-filed through an authorized provider.",
+    "If you don't believe you're required to file, Form 15103 is the place to say so; a form-only response can be submitted online through an IRS Online Account.",
+    "Mail everything to the address on the notice, or fax it to the number listed there.",
+    "If you owe and can't pay, the IRS says to file anyway — payment plans are available."
+   ],
+   "reassurance": "This follow-up repeats the earlier request, and the IRS page attaches no enforcement action to it.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp516-notice",
+   "verified": true
+  },
+  {
+   "code": "CP518",
+   "title_official": "This is your final reminder; we still don't have a record that you filed your prior year tax returns.",
+   "plain_meaning": "This is the last letter in the unfiled-return series. If the IRS doesn't hear from you, it may determine your tax for you from the income reports it has on file — a version that leaves out your deductions and credits. Penalty and interest may keep accruing in the meantime, and any refund for that year stays delayed until the return is in.",
+   "urgency": "soon",
+   "deadline": "No specific date is given; the IRS asks for an immediate response, and after this notice it may calculate your tax for you.",
+   "what_to_do": [
+    "File the return yourself, with Form 15103 explaining why it's late or that you already filed — your own return keeps your deductions and credits in the math.",
+    "If no return is required of you, use Form 15103 to explain why; that form alone can go in online through an IRS Online Account.",
+    "Send your response to the address on the notice, or fax it to the number shown."
+   ],
+   "reassurance": "Even this final reminder mentions no levy or lien — filing your own return now keeps the numbers in your hands.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp518-notice",
+   "verified": true
+  },
+  {
+   "code": "CP63",
+   "title_official": "We're holding your refund because our records show you still haven't filed one or more tax returns.",
+   "plain_meaning": "You're due a refund for a year you did file, but the IRS is holding it because other years appear to be unfiled and it believes tax may be owed on them. The money hasn't been taken — it's parked until the missing returns come in or you explain why none were needed. If those returns do show tax due, some or all of the held refund may be used to pay it.",
+   "urgency": "soon",
+   "deadline": "No date is set; the hold simply continues until the IRS hears from you. If you filed the missing returns within the past eight weeks, nothing more is needed.",
+   "what_to_do": [
+    "File the past-due returns listed on the notice — the IRS says it can release the hold once it has received all of them.",
+    "If you weren't required to file for those years, call the toll-free number on the notice, or write to the address on it, and explain.",
+    "If it has been more than eight weeks since you filed, or you disagree with the notice, call the number printed on it.",
+    "If a filed return shows you owe more than the refund covers, you may qualify for a payment plan and can apply online."
+   ],
+   "reassurance": "The refund is held, not gone — the IRS states it releases the hold once the past-due returns are in or you've shown none were needed.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp63-notice",
+   "verified": true
+  },
+  {
+   "code": "CP80",
+   "title_official": "We credited payments to your tax account, but we haven't received a return for that tax year.",
+   "plain_meaning": "The IRS shows payments or withholding credited to your account for a tax year, with no return on file to match them against. Typically this notice points out a credit in your favor and asks for the return so the year can be settled — often by sending that money back to you.",
+   "urgency": "soon",
+   "deadline": "This notice generally sets no date of its own, but refunds usually must be claimed within a limited window after the return's original due date, so it's best not to let it sit.",
+   "what_to_do": [
+    "If you haven't filed for that year, file the return — the credit the IRS is holding gets applied to it, and any overpayment can come back to you.",
+    "If you already filed, send a newly signed copy of that return to the address shown on the notice.",
+    "If you're not required to file for that year, contact the IRS at the number on the notice to explain."
+   ],
+   "reassurance": "A CP80 generally concerns money credited to your side of the ledger — the request is for a return, not a payment.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp80-notice",
+   "verified": false
+  },
+  {
+   "code": "CP2566",
+   "title_official": "We didn't receive your tax return, so we calculated your tax, penalty and interest for you",
+   "plain_meaning": "The IRS never got a return from you for this year, so it built one on your behalf using the income your employers, banks, and others reported — and that version includes none of your deductions, credits, or expenses. This letter shows you the IRS's math and asks you to either file your real return or accept their number.",
+   "urgency": "soon",
+   "deadline": "Respond by the date printed on your notice. If you filed within the past eight weeks, the IRS says no action is needed.",
+   "what_to_do": [
+    "Find the response date on the notice first — that's your window.",
+    "To file your actual return (usually the better move, since the IRS version skips your deductions), e-file if the year is within the past two; older returns go by mail with the response form from the notice.",
+    "To accept the IRS's figure instead, complete and return the response form, then pay in full or look into other payment options.",
+    "If you believe you weren't required to file at all, call the number listed on the notice and say so."
+   ],
+   "reassurance": "This is a proposal rather than a final bill — filing your own return may reduce the amount due, because the IRS's version claims nothing on your behalf.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp2566-notice",
+   "verified": true
+  },
+  {
+   "code": "CP3219N",
+   "title_official": "Notice of Deficiency (90-day letter): we didn't receive your return and calculated your tax, penalty and interest",
+   "plain_meaning": "This is the formal legal step after the IRS calculated a return for you and heard nothing back. The letter sets a real clock: 90 days from its date to file your own return, agree to the amount, or petition the U.S. Tax Court. Once the 90 days pass, the assessment becomes final and your options narrow considerably.",
+   "urgency": "act-now",
+   "deadline": "90 days from the date on the notice (150 days if you're outside the U.S.) to file a Tax Court petition. The IRS states this deadline is not extended by filing a return, and the page describes no way to extend it.",
+   "what_to_do": [
+    "Find the date on the notice and count 90 days — write that date down before anything else.",
+    "If you disagree with the IRS's numbers, file your actual tax return by the date shown; years within the past two can be e-filed.",
+    "To contest it in Tax Court, file a petition before the deadline — electronically through the court's DAWSON system or by mail. Simplified small-case procedures exist for disputes of $50,000 or less per tax year.",
+    "If you agree with the amount, sign and return the response form and pay what you can — a payment plan is available when full payment isn't possible."
+   ],
+   "reassurance": "Inside the 90 days every option is still open — filing your own return, with the deductions the IRS couldn't claim for you, often resolves this without court at all.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp3219n-notice",
+   "verified": true
+  },
+  {
+   "code": "CP2000",
+   "title_official": "The income or payment information we have on file doesn't match your return; we're proposing changes",
+   "plain_meaning": "Something a third party reported — a W-2, a 1099, bank interest — doesn't line up with the return you filed, and the IRS is proposing an adjustment. The difference may raise your tax, lower it, or change nothing at all. The IRS states directly that this notice isn't a bill.",
+   "urgency": "soon",
+   "deadline": "Reply by the date listed on your notice. If you need more time, send an extension request using one of the notice's reply options.",
+   "what_to_do": [
+    "Compare the notice against your return and your records — work out whether the IRS's information is right before deciding anything.",
+    "If you agree and have nothing else to report, follow the notice's instructions; no amended return is needed in that case.",
+    "If you disagree, complete and sign the response form, state your disagreement, and attach documents that support your numbers.",
+    "If the notice is right but you also have other income, credits, or expenses to report, file Form 1040-X with 'CP2000' written across the top and submit it with your response form."
+   ],
+   "reassurance": "In the IRS's own words, this notice isn't a bill — it's a proposed change you're allowed to answer, correct, or contest.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp2000-notice",
+   "verified": true
+  },
+  {
+   "code": "CP49",
+   "title_official": "We used all or part of your refund to pay a tax debt",
+   "plain_meaning": "Your refund existed — the IRS applied some or all of it to a tax balance you owed from another year. This letter tells you what was taken and where it went. If the refund covered the whole debt and you owe nothing else, there may be nothing left for you to do.",
+   "urgency": "routine",
+   "deadline": null,
+   "what_to_do": [
+    "Read the notice to see how much of the refund was applied and to which year's balance.",
+    "If a balance remains, you can pay it online, or apply for a payment plan if paying in full isn't possible right now.",
+    "If you already have a payment plan for that balance, keep making your payments — the IRS says you can disregard this notice.",
+    "If the debt belongs to your spouse and part of your refund went to it, you may be able to claim your share back with Form 8379, Injured Spouse Allocation."
+   ],
+   "reassurance": "If only part of your refund was used, the IRS says the rest comes to you as a check within three weeks, as long as you owe no other debts it must collect.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp49-notice",
+   "verified": true
+  },
+  {
+   "code": "CP14",
+   "title_official": "You owe money on unpaid taxes",
+   "plain_meaning": "This is the IRS's first bill. It believes there's a balance on your return, and this letter states the amount and gives you a due date to pay it or make an arrangement.",
+   "urgency": "soon",
+   "deadline": "The payment due date printed on your notice — there is no standard number of days; the date on your copy is the one that counts.",
+   "what_to_do": [
+    "Review the notice for the amount owed, the due date, and your payment options — all are printed on it.",
+    "If you can pay the full balance by that date, do it; the IRS says no interest is charged when the full amount is paid by the date on the notice.",
+    "If full payment isn't possible, set up a payment plan — the online application works for most people — and contact the IRS by the due date about what you can't pay.",
+    "If the amount looks wrong, call the number in the notice's IRS Help section with your supporting documents ready, such as canceled checks or an amended return."
+   ],
+   "reassurance": "Nothing is being taken from you here — this is the first bill, and paying in full by its date keeps interest out of the picture entirely.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp14-notice",
+   "verified": true
+  },
+  {
+   "code": "CP501",
+   "title_official": "A reminder that you owe a balance on one of your tax accounts",
+   "plain_meaning": "You've been billed before and the balance is still open, so the IRS is writing again. The letter restates what you owe and lays out the same options — pay, arrange a plan, or call if you disagree.",
+   "urgency": "soon",
+   "deadline": "The due date shown on your notice. Reaching the IRS by that date matters: depending on your situation, it may even be able to remove the penalty.",
+   "what_to_do": [
+    "Check the amount and the due date on the notice — interest accrues on the unpaid balance, so the figure may have moved since your first bill.",
+    "Pay by the due date, online or by mail with the bottom portion of the notice included so your account is credited correctly.",
+    "If full payment isn't realistic, apply through the online payment agreement application or mail Form 9465 — an installment agreement is treated as addressing the debt.",
+    "If you disagree with the balance, call the toll-free number on the notice with documents that back you up."
+   ],
+   "reassurance": "The IRS calls this notice a reminder — a federal tax lien is something its page describes as a possible next step if the letter goes unanswered, not something this letter does.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp501-notice",
+   "verified": true
+  },
+  {
+   "code": "CP503",
+   "title_official": "Second reminder that you still owe a balance on one of your tax accounts",
+   "plain_meaning": "This is the IRS's second reminder on the same unpaid balance, which means the earlier letters went unanswered or unresolved. Your options are unchanged, but the notices after this one begin to carry heavier consequences, starting with a possible federal tax lien.",
+   "urgency": "soon",
+   "deadline": "The due date shown on the notice; the IRS asks you to pay or call by then. If the balance stays unaddressed, it may file a Notice of Federal Tax Lien.",
+   "what_to_do": [
+    "Pay the full amount by the due date if you can — that stops additional penalties and interest from building.",
+    "If you can't, request an installment agreement online or by mailing Form 9465; a plan in place is what keeps this from escalating.",
+    "If you've already paid or set up a plan, call the number on your notice so your account reflects it.",
+    "If the amount seems wrong, call before the due date and have your records on hand."
+   ],
+   "reassurance": "A payment plan remains fully available at this stage, and arranging one is the ordinary way balances like this get resolved.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp503-notice",
+   "verified": true
+  },
+  {
+   "code": "CP504",
+   "title_official": "Notice of Intent to Levy (Internal Revenue Code section 6331(d)) — the IRS hasn't received payment on your unpaid balance",
+   "plain_meaning": "With this notice the IRS can take your state income tax refund and apply it to the debt. If a balance remains after that, the letter warns that other property — wages, bank accounts, business and personal assets, Social Security benefits — can follow, after a further notice giving you the right to a hearing.",
+   "urgency": "act-now",
+   "deadline": "The notice says to pay the amount due immediately — no grace window is printed. Responding now, even by phone or by starting a payment plan, is what keeps the levy from moving forward.",
+   "what_to_do": [
+    "If you can pay in full, do it now — online is fastest, or mail payment with the bottom portion of the notice.",
+    "If you can't, pay what you can today and set up an installment agreement, using the online tool or the number on your notice.",
+    "If you disagree with the amount, or want to appeal before collection begins, call the toll-free number and ask about the Collection Appeals Program.",
+    "If you've already paid or have a plan in place, call anyway to confirm your account shows it before anything proceeds."
+   ],
+   "reassurance": "A state tax refund is what this notice reaches; before wages or bank accounts can be levied, the IRS must send a further notice with the right to a hearing — and acting now can stop the process before anything is taken.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp504-notice",
+   "verified": true
+  },
+  {
+   "code": "LT11",
+   "title_official": "We haven't received your payment of overdue taxes and intend to seize your property or rights to property — contact us immediately",
+   "plain_meaning": "This is the IRS's warning that it intends to levy — to take from wages, bank accounts, or other property toward an unpaid balance — and it opens a formal right of appeal. Requesting a Collection Due Process hearing within the letter's window puts your case before the levy can proceed.",
+   "urgency": "act-now",
+   "deadline": "The letter itself sets the date to request a Collection Due Process hearing — the IRS page says to follow the letter's instructions, so go by the exact date printed on your copy. That window is generally 30 days from the letter's date.",
+   "what_to_do": [
+    "Find the date printed on the letter and, if you disagree or need the levy paused, follow its instructions to request a Collection Due Process hearing (Form 12153) before the window closes.",
+    "Pay what you can, even partially — a partial payment shrinks the interest and penalties that keep building on the rest.",
+    "If you can't pay in full and your filings are current, request an installment agreement; for balances under $50,000 the Online Payment Agreement tool may work.",
+    "If you already paid, send proof to the address at the top of the notice; if you can't pay anything right now, call the number listed."
+   ],
+   "reassurance": "Nothing has been seized — this letter is the required warning, and responding within its window preserves your right to a hearing before any levy.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-lt11-notice",
+   "verified": true
+  },
+  {
+   "code": "CP90",
+   "title_official": "We intend to levy certain assets for unpaid taxes and are informing you of your right to a Collection Due Process hearing",
+   "plain_meaning": "The IRS plans to collect an unpaid balance by levy — taking from assets such as wages or bank accounts — and this notice formally tells you that you have the right to a hearing first. Filing Form 12153 to request that hearing is how you press pause and make your case.",
+   "urgency": "act-now",
+   "deadline": "Your notice states the date by which to request a Collection Due Process hearing; the IRS page points you to the notice itself for it. In most cases that window runs 30 days from the notice date — use the exact date printed on yours.",
+   "what_to_do": [
+    "If you disagree with the levy or want it paused, request a hearing with Form 12153 before the date on your notice — documents can go in through the Document Upload Tool with the access code on the notice, or by mail.",
+    "Pay what you owe through the IRS payments page if you can, or call the number on the notice about a payment plan or an offer in compromise.",
+    "If you'd rather have someone else handle the contact, Form 2848 authorizes a representative to speak with the IRS for you.",
+    "If this feels like too much to carry alone, the Taxpayer Advocate Service or a Low Income Taxpayer Clinic may be able to help for free."
+   ],
+   "reassurance": "A levy has not happened yet — this notice exists precisely to give you a formal chance to be heard before one does.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp90-notice",
+   "verified": true
+  },
+  {
+   "code": "CP523",
+   "title_official": "Notice of intent to terminate your installment agreement and seize (levy) your assets",
+   "plain_meaning": "Your payment plan has defaulted — often from a missed payment or a new balance — and the IRS is warning that it will end the agreement, after which it could file a lien or levy wages or bank accounts. Plans in this spot can often be reinstated, and a phone call is usually what starts that.",
+   "urgency": "act-now",
+   "deadline": "Contact the IRS as soon as possible and no later than 30 days from the date of the notice. Separately, make your payment before the termination date shown on your copy to keep the agreement from ending.",
+   "what_to_do": [
+    "Call the number printed on the notice right away and ask about reinstating the agreement — do this even if you've already fixed the problem, so the IRS has a record of it.",
+    "If you can, make your payment through the IRS payments page before the termination date on the notice.",
+    "If you still disagree after speaking with the IRS, you can file an appeal and request a hearing with the IRS Independent Office of Appeals.",
+    "If you'd prefer not to make the call yourself, Form 2848 lets a representative contact the IRS for you, and a Low Income Taxpayer Clinic may help if you qualify."
+   ],
+   "reassurance": "The IRS's own page says to contact it right away to see if you can reinstate the agreement — possibly with a fee — so a default at this stage is usually recoverable.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-cp523-notice",
+   "verified": true
+  },
+  {
+   "code": "LT16",
+   "title_official": "We're trying to collect unpaid taxes from you and/or our files show we're missing tax returns from you",
+   "plain_meaning": "The IRS wants missing returns filed, an unpaid balance addressed, or both. The letter warns that leaving it unanswered can lead to enforcement — a federal tax lien, or seizure of assets or wages — but those are described as what could follow, not what this notice does. There is still room to get ahead of it by filing and arranging payment.",
+   "urgency": "soon",
+   "deadline": "No single calendar deadline — the IRS says to file missing returns as soon as possible and to pay by the due date on your notice. If you paid in full within the last 21 days, the page says you can disregard this letter.",
+   "what_to_do": [
+    "File any missing returns as soon as you can — being current on filings is also what makes you eligible for an installment agreement.",
+    "Pay the balance in full if possible, which stops enforcement and limits further interest and penalties; otherwise pay what you can and request a plan (balances under $50,000 may qualify online).",
+    "If money is genuinely tight, ask about having the account marked currently not collectible, or check the offer in compromise pre-qualifier tool.",
+    "If the amount looks wrong or you already paid, remember payments can take up to 21 days to post — and a return you sent more than 10 weeks ago that's still listed as missing should go in again, signed."
+   ],
+   "reassurance": "The consequences this letter describes are conditional — filing what's missing and arranging payment is the path the IRS itself lays out for staying clear of them.",
+   "source_url": "https://www.irs.gov/individuals/understanding-your-lt16-notice",
+   "verified": true
+  }
+ ]
+}
