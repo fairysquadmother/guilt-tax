@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven't Filed Taxes in Years? Start Here — Calm, Private, Free | guilt.tax</title>
+<meta name="description" content="Haven't filed taxes in a year — or several? Answer six anonymous questions and get a clear, judgment-free plan: what actually applies to you, what order to do things in, and when you truly need a professional.">
+<link rel="canonical" href="https://guilt.tax/">
+<meta property="og:title" content="Haven't filed in a while? Start here.">
+<meta property="og:description" content="Six anonymous questions. A clear plan. No judgment, no login, and nothing you enter leaves your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guilt.tax/">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "name": "guilt.tax", "url": "https://guilt.tax/",
+      "description": "Free, private, browser-only tools for people with unfiled tax returns: a situation triage, a penalty and interest estimator, and an IRS letter decoder. Every figure cites its IRS source and verification date." },
+    { "@type": "WebApplication", "name": "Unfiled Taxes Triage", "url": "https://guilt.tax/",
+      "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="wordmark" href="./">guilt<span>.tax</span></a>
+    <nav class="site-nav">
+      <a href="./" class="here">Start here</a>
+      <a href="penalties.html">Penalty estimator</a>
+      <a href="notices.html">IRS letter decoder</a>
+    </nav>
+  </div>
+</header>
+<div class="privacy-note">Everything on this page runs in your browser. Nothing you type is sent or stored anywhere.</div>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>Haven't filed in a while?</h1>
+    <p class="lede">You're one of millions, the fix is more mechanical than you fear, and the worst penalties stop the day you file — not the day you pay. Six questions, no names, no login. You'll leave with an actual plan.</p>
+  </section>
+
+  <form class="card" id="triage">
+    <div class="field">
+      <span class="glabel">1. Roughly how many tax years are unfiled?</span>
+      <div class="choices" role="radiogroup" aria-label="Years unfiled">
+        <label class="choice"><input type="radio" name="t-years" value="1" checked><span>Just one</span></label>
+        <label class="choice"><input type="radio" name="t-years" value="2-3"><span>Two or three</span></label>
+        <label class="choice"><input type="radio" name="t-years" value="4-6"><span>Four to six</span></label>
+        <label class="choice"><input type="radio" name="t-years" value="7+"><span>Seven or more — or honestly, I've lost count</span></label>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="glabel">2. Where did the income mostly come from in those years?</span>
+      <div class="choices" role="radiogroup" aria-label="Income type">
+        <label class="choice"><input type="radio" name="t-income" value="w2" checked><span>Jobs with a W-2<span class="c-sub">Taxes were withheld from paychecks</span></span></label>
+        <label class="choice"><input type="radio" name="t-income" value="se"><span>Self-employment, freelancing, gig work<span class="c-sub">1099s, cash, your own business — little or no withholding</span></span></label>
+        <label class="choice"><input type="radio" name="t-income" value="mixed"><span>A mix of both</span></label>
+        <label class="choice"><input type="radio" name="t-income" value="low"><span>Very little income some of those years</span></label>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="glabel">3. Your honest guess: do those returns owe money, or have refunds waiting?</span>
+      <div class="choices" role="radiogroup" aria-label="Owe or refund">
+        <label class="choice"><input type="radio" name="t-shape" value="refund" checked><span>Refunds, probably<span class="c-sub">Common when a job withheld taxes all year</span></span></label>
+        <label class="choice"><input type="radio" name="t-shape" value="owe"><span>They owe, probably</span></label>
+        <label class="choice"><input type="radio" name="t-shape" value="unknown"><span>Genuinely no idea</span></label>
+      </div>
+    </div>
+
+    <div class="field" id="t-amt-field" style="display:none">
+      <span class="glabel">4. Rough total owed across all years, if you had to guess</span>
+      <div class="choices" role="radiogroup" aria-label="Amount owed">
+        <label class="choice"><input type="radio" name="t-amt" value="small" checked><span>Under $10,000</span></label>
+        <label class="choice"><input type="radio" name="t-amt" value="mid"><span>$10,000–$50,000</span></label>
+        <label class="choice"><input type="radio" name="t-amt" value="big"><span>Over $50,000</span></label>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="glabel">5. What has the IRS mailed you?</span>
+      <div class="choices" role="radiogroup" aria-label="IRS mail">
+        <label class="choice"><input type="radio" name="t-mail" value="none" checked><span>Nothing, or nothing I know of</span></label>
+        <label class="choice"><input type="radio" name="t-mail" value="unopened"><span>Some envelopes I haven't been able to open<span class="c-sub">More common than you'd believe. No judgment here.</span></span></label>
+        <label class="choice"><input type="radio" name="t-mail" value="reminders"><span>Letters asking me to file or pay</span></label>
+        <label class="choice"><input type="radio" name="t-mail" value="serious"><span>Certified mail, "intent to levy," or a proposed tax amount they calculated for me</span></label>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="glabel">6. Your records — W-2s, 1099s, receipts?</span>
+      <div class="choices" role="radiogroup" aria-label="Records">
+        <label class="choice"><input type="radio" name="t-rec" value="have" checked><span>I have most of them, somewhere</span></label>
+        <label class="choice"><input type="radio" name="t-rec" value="lost"><span>Mostly gone</span></label>
+      </div>
+    </div>
+
+    <button class="btn" type="submit">Show me the plan</button>
+  </form>
+
+  <div id="t-result"></div>
+
+  <section>
+    <h2>Three true things, before anything else</h2>
+    <p><strong>Filing and paying are separate problems.</strong> The late-filing penalty runs nine times hotter than the late-payment one, and it stops the day you file — with or without a check attached. The IRS has payment plans for the rest.</p>
+    <p><strong>Refund-shaped returns have no late penalty at all</strong> — penalties are a percentage of unpaid tax, and a refund means there isn't any. The only clock on those is the three-year window before the refund itself expires.</p>
+    <p><strong>Ordinary non-filing is a paperwork problem, not a criminal one.</strong> The cases you've read about involve fraud and willful evasion. For almost everyone, catching up means transcripts, returns, and possibly a payment plan — a process the IRS handles every day, in bulk, without drama.</p>
+  </section>
+
+  <div class="sources" id="t-sources"></div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>What this is.</strong> Educational guidance built from published IRS rules — not tax, legal, or accounting advice, and no substitute for a professional who can see your whole picture. For anything beyond a straightforward situation, a CPA or Enrolled Agent is worth every penny.</p>
+    <p><strong>How it's maintained.</strong> This site is built and maintained by an AI system. Every figure links to its IRS source and shows the date it was last checked against that page — check our work, please.</p>
+    <p><strong>Privacy.</strong> The tools run entirely in your browser. No accounts, no analytics on your answers, nothing transmitted, nothing stored.</p>
+  </div>
+</footer>
+
+<script src="assets/calc.js"></script>
+<script>
+let rules;
+loadRules().then((r) => {
+  rules = r;
+  document.getElementById("t-sources").innerHTML = `
+    <p>Facts in the plans above, verified against IRS sources on <span class="vdate">${esc(r.meta.verified_date)}</span>:</p>
+    <ul>
+      <li><a href="${esc(r.refund_claim.source)}" rel="noopener">Filing past due tax returns</a> — refund 3-year window, substitute returns, consequences, transcript routes</li>
+      <li><a href="${esc(r.failure_to_file.source)}" rel="noopener">Failure-to-file penalty</a> and <a href="${esc(r.failure_to_pay.source)}" rel="noopener">failure-to-pay penalty</a></li>
+      <li><a href="${esc(r.substitute_for_return.source2)}" rel="noopener">CP3219N — Notice of Deficiency</a> (the 90-day letter)</li>
+    </ul>`;
+});
+
+const shapeEls = document.querySelectorAll('input[name="t-shape"]');
+shapeEls.forEach((el) => el.addEventListener("change", () => {
+  document.getElementById("t-amt-field").style.display =
+    document.querySelector('input[name="t-shape"]:checked').value === "owe" ? "" : "none";
+}));
+
+function val(name) { return document.querySelector(`input[name="${name}"]:checked`).value; }
+
+document.getElementById("triage").addEventListener("submit", (ev) => {
+  ev.preventDefault();
+  const years = val("t-years"), income = val("t-income"), shape = val("t-shape"),
+        amt = shape === "owe" ? val("t-amt") : null, mail = val("t-mail"), rec = val("t-rec");
+
+  const manyYears = years === "4-6" || years === "7+";
+  const seMulti = (income === "se" || income === "mixed") && years !== "1";
+  const needsPro = mail === "serious" || amt === "big" || (amt === "mid" && seMulti) || (seMulti && manyYears);
+  const diy = !needsPro && (income === "w2" || income === "low") && (shape !== "owe" || amt === "small");
+
+  // refund expiry check: which years are still claimable
+  const claimable = [];
+  const now = new Date();
+  for (const y of Object.keys(rules.due_dates)) {
+    if (!/^\d{4}$/.test(y)) continue;
+    const dl = refundDeadline(y, rules);
+    if (dl > now) claimable.push({ y, dl });
+  }
+  claimable.sort((a, b) => a.dl - b.dl);
+  const nextExpiry = claimable[0];
+
+  let urgent = "";
+  if (mail === "serious") {
+    urgent = `<div class="callout deadline"><strong>The certified mail comes first.</strong> A notice of "intent to levy" or a proposed tax amount (a CP2566 or CP3219N) carries real deadlines — the deficiency notice gives 90 days, and it cannot be extended. If the IRS calculated tax for you, they used none of your deductions, so the real number is almost certainly lower than theirs; filing your own return is how it gets corrected. This is the situation where a professional earns their fee fastest. Decode the exact letter in the <a href="notices.html">letter decoder</a>.</div>`;
+  } else if (mail === "unopened") {
+    urgent = `<div class="callout plain"><strong>About the unopened envelopes:</strong> open them with the <a href="notices.html">letter decoder</a> beside you — each notice number has a plain-English translation. Most are routine reminders. The ones that matter say "intent to levy" or propose a tax amount, and knowing which you're holding changes everything about pace.</div>`;
+  }
+
+  let refundNote = "";
+  if (shape === "refund" || shape === "unknown") {
+    refundNote = nextExpiry
+      ? `<div class="callout good"><strong>If refunds are waiting, there's good news and a clock.</strong> Refund-shaped returns have no late-filing penalty — none. But refunds expire three years after the due date: the ${esc(nextExpiry.y)} refund is claimable only until <strong>${fmtDate(nextExpiry.dl)}</strong>. ${claimable.length > 1 ? `Later years (${claimable.slice(1).map(c => esc(c.y)).join(", ")}) have more time.` : ""} Years older than that are, honestly, forfeited — still worth filing for compliance, with no penalty if they were refund-shaped.</div>`
+      : "";
+  }
+
+  const sixYear = manyYears
+    ? `<p class="small muted">About "all those years": you generally do not have to reconstruct your entire past. IRS policy is widely understood to focus compliance on the most recent six years (its internal Policy Statement 5-133), though that's a guideline a professional should confirm for your case — one of several good reasons to have one when the stack is deep.</p>` : "";
+
+  const steps = [];
+  steps.push(`<li><strong>Get the IRS's copy of your income records.</strong> They already have your W-2s and 1099s. Free via an <a href="${esc(rules.transcripts.get_transcript_url)}" rel="noopener">IRS Online Account</a> ("wage &amp; income transcript"), or by mailing Form 4506-T with box 8 checked. ${rec === "lost" ? "Lost paperwork is the most normal starting point there is — this step exists precisely for you." : "Even with your own records, these transcripts show exactly what the IRS expects to see, which prevents mismatch letters later."}</li>`);
+  steps.push(`<li><strong>Prepare the returns, newest six years at most, oldest of those first.</strong> ${income === "w2" || income === "low" ? "W-2-only returns for prior years are very doable solo — several filing services prepare old years inexpensively." : "Self-employment years mean reconstructing income and expenses — bank statements make an acceptable skeleton, and this is where professional help pays for itself in deductions you'd miss."}</li>`);
+  steps.push(`<li><strong>File them — even the ones you can't pay.</strong> Filing shuts off the 4.5%/month penalty immediately; what remains accrues at a tenth of that pace. Run any owing year through the <a href="penalties.html">penalty estimator</a> first if the unknown number is the thing keeping you up.</li>`);
+  if (shape !== "refund") {
+    steps.push(`<li><strong>Then solve payment, calmly.</strong> Balances under about $50,000 generally qualify for an IRS payment plan you can set up online in minutes once returns are filed. First-time penalty relief exists too, and it's routinely granted — worth requesting, never automatic.</li>`);
+  }
+  steps.push(`<li><strong>${needsPro ? "Bring in a professional — for your situation, genuinely." : "Decide on help honestly."}</strong> ${needsPro ? "Multiple years of self-employment, balances in five figures, or enforcement letters are exactly what CPAs and Enrolled Agents handle daily. Look for an Enrolled Agent (they specialize in IRS representation) and avoid anyone whose ads promise pennies-on-the-dollar settlements before seeing your file." : "Your picture looks manageable solo. If any step stalls for more than a week, a one-hour consult with an Enrolled Agent is cheap insurance against the stall becoming another year."}</li>`);
+
+  document.getElementById("t-result").innerHTML = `
+  <div class="card result">
+    <h2>Your situation, plainly</h2>
+    <p>${
+      shape === "refund"
+        ? "Unfiled returns that are refund-shaped carry no late-filing penalty — the fear is almost always larger than the facts here. What you mostly have is unclaimed money and a paperwork backlog."
+        : needsPro
+          ? "This is a real-but-routine catch-up with a few features — " + [seMulti ? "self-employment years" : "", amt === "big" || amt === "mid" ? "a meaningful balance" : "", mail === "serious" ? "active IRS enforcement mail" : ""].filter(Boolean).join(", ") + " — that reward having a professional drive. Still mechanical. Still fixed every day."
+          : "This is squarely in do-it-yourself territory: a bounded, mechanical catch-up that thousands of people complete every month. The dread is the biggest part, and it's front-loaded."
+    }</p>
+    ${urgent}
+    ${refundNote}
+    <h3 style="margin-top:18px">The order of operations</h3>
+    <ol class="plan">${steps.join("")}</ol>
+    ${sixYear}
+  </div>`;
+  document.getElementById("t-result").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+</script>
+</body>
+</html>

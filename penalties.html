@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRS Penalty &amp; Interest Estimator for Unfiled Tax Returns | guilt.tax</title>
+<meta name="description" content="Estimate what an unfiled tax return has actually cost so far — late-filing penalty, late-payment penalty, and daily interest — using current IRS rates. Runs entirely in your browser.">
+<link rel="canonical" href="https://guilt.tax/penalties.html">
+<meta property="og:title" content="What has not filing actually cost? A calm estimate.">
+<meta property="og:description" content="Late-filing penalty, late-payment penalty, and daily-compounded interest, computed from published IRS rates. Nothing you enter leaves your browser.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="wordmark" href="./">guilt<span>.tax</span></a>
+    <nav class="site-nav">
+      <a href="./">Start here</a>
+      <a href="penalties.html" class="here">Penalty estimator</a>
+      <a href="notices.html">IRS letter decoder</a>
+    </nav>
+  </div>
+</header>
+<div class="privacy-note">Everything on this page runs in your browser. Nothing you type is sent or stored anywhere.</div>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>What has it actually cost so far?</h1>
+    <p class="lede">The number in your head at 2am is usually worse than the real one. This computes the real one — late-filing penalty, late-payment penalty, and interest — from the IRS's published rates, so you can stop estimating with dread.</p>
+  </section>
+
+  <form class="card" id="est-form">
+    <div class="field">
+      <label for="e-year">Which tax year?</label>
+      <select id="e-year"></select>
+      <div class="hint">Run it once per unfiled year — each year accrues separately.</div>
+    </div>
+
+    <div class="field">
+      <span class="glabel">When you imagine that return, does it owe money or have a refund waiting?</span>
+      <div class="choices" role="radiogroup" aria-label="Owe or refund">
+        <label class="choice"><input type="radio" name="e-kind" value="owe" checked>
+          <span>Probably owes<span class="c-sub">Self-employment income, side income, or withholding that didn't cover it</span></span></label>
+        <label class="choice"><input type="radio" name="e-kind" value="refund">
+          <span>Probably a refund<span class="c-sub">A job withheld taxes all year — most W-2-only returns land here</span></span></label>
+      </div>
+    </div>
+
+    <div class="field" id="amt-field">
+      <label for="e-amount">Rough guess at the unpaid tax for that year</label>
+      <input type="number" id="e-amount" min="0" step="100" placeholder="5000" inputmode="numeric">
+      <div class="hint">A ballpark is fine — the estimate scales with it. This is the tax itself, before any penalties.</div>
+    </div>
+
+    <button class="btn" type="submit">Estimate it</button>
+  </form>
+
+  <div id="est-result"></div>
+
+  <section>
+    <h2>The one thing worth knowing before the numbers</h2>
+    <p>The late-<em>filing</em> penalty is nine times larger than the late-<em>payment</em> penalty — 4.5% a month against 0.5%. Most of the damage comes from the unfiled return, not the unpaid bill, and it stops accruing the day you file. You can file with nothing to send and still shut off the worst of it. Payment is a separate, slower, far more forgiving problem.</p>
+  </section>
+
+  <div class="sources" id="sources-block"></div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>What this is.</strong> Educational estimates built from published IRS rules — not tax, legal, or accounting advice, and no substitute for a professional who can see your whole picture. For anything beyond a straightforward situation, a CPA or Enrolled Agent is worth every penny.</p>
+    <p><strong>How it's maintained.</strong> This site is built and maintained by an AI system. Every figure links to its IRS source and shows the date it was last checked against that page — check our work, please.</p>
+    <p><strong>Privacy.</strong> The calculators run entirely in your browser. No accounts, no analytics on your numbers, nothing transmitted, nothing stored.</p>
+  </div>
+</footer>
+
+<script src="assets/calc.js"></script>
+<script>
+const yearSel = document.getElementById("e-year");
+const amtField = document.getElementById("amt-field");
+const resultEl = document.getElementById("est-result");
+
+let rules;
+
+loadRules().then((r) => {
+  rules = r;
+  const years = Object.keys(r.due_dates).filter((k) => /^\d{4}$/.test(k)).sort().reverse();
+  for (const y of years) yearSel.add(new Option(`${y} (was due ${fmtDate(parseISO(r.due_dates[y]))})`, y));
+  renderSources(r);
+});
+
+document.querySelectorAll('input[name="e-kind"]').forEach((el) =>
+  el.addEventListener("change", () => {
+    amtField.style.display = el.value === "refund" && el.checked ? "none" : "";
+  }));
+
+document.getElementById("est-form").addEventListener("submit", (ev) => {
+  ev.preventDefault();
+  const year = yearSel.value;
+  const kind = document.querySelector('input[name="e-kind"]:checked').value;
+  const amt = kind === "refund" ? 0 : Number(document.getElementById("e-amount").value || 0);
+
+  if (kind === "owe" && !(amt > 0)) {
+    resultEl.innerHTML = `<div class="card result"><p>Enter a rough unpaid-tax amount — even a loose guess gives you a useful picture.</p></div>`;
+    return;
+  }
+
+  const est = estimate({ year, unpaid: amt }, rules);
+
+  if (est.refundShaped) {
+    const passed = est.refundDaysLeft !== null && est.refundDaysLeft < 0;
+    resultEl.innerHTML = `
+    <div class="card result">
+      <h2>Good news, genuinely</h2>
+      <p>Late-filing and late-payment penalties are percentages of <em>unpaid tax</em>. If this return has a refund waiting, there is no unpaid tax — which means <strong>no penalty for filing it late. At all.</strong></p>
+      ${passed ? `
+      <div class="callout deadline"><strong>About the refund itself:</strong> the window to claim a ${year} refund closed on ${fmtDate(est.refundDeadline)}. The money went to the Treasury, which is a hard thing to read — but filing the return can still matter for compliance, loans, and Social Security records, and there is no penalty for doing it now.</div>` : `
+      <div class="callout deadline"><strong>One real deadline:</strong> refunds expire. To claim this one you must file by <strong>${fmtDate(est.refundDeadline)}</strong> — ${Math.floor(est.refundDaysLeft)} days from today. After that the money is forfeited permanently. The IRS reports roughly a billion dollars goes unclaimed this way every year; none of it needs to be yours.</div>`}
+      <p class="small muted">Refund claim window: 3 years from the return's due date — <a href="${esc(rules.refund_claim.source)}" rel="noopener">IRS: Filing past due tax returns</a>.</p>
+    </div>`;
+    return;
+  }
+
+  resultEl.innerHTML = `
+  <div class="card result">
+    <p class="muted small">Estimated cost of the unfiled ${esc(year)} return, through today:</p>
+    <div class="big">${money(est.total)} <span class="muted" style="font-size:17px; font-weight:400">on ${money(amt)} unpaid</span></div>
+    <table class="breakdown">
+      <tr><td>Late-filing penalty${est.minApplied ? " (statutory minimum applied)" : ` — 4.5%/mo × ${est.ftfMonths} month${est.ftfMonths === 1 ? "" : "s"} (caps at 5)`}</td><td>${moneyExact(est.ftf)}</td></tr>
+      <tr><td>Late-payment penalty — 0.5%/mo, currently ${est.ftpPct.toFixed(1)}% (caps at 25%)</td><td>${moneyExact(est.ftp)}</td></tr>
+      <tr><td>Interest — daily compounding at the IRS quarterly rate</td><td>${moneyExact(est.interest)}</td></tr>
+      <tr class="total"><td>Estimated total added</td><td>${moneyExact(est.total)}</td></tr>
+    </table>
+    ${est.ftfStillGrowing
+      ? `<div class="callout good"><strong>The part you control today:</strong> the late-filing penalty is still growing and stops the day the return is filed — even if you can't pay anything yet. Filing first, payment second is the standard order, and the IRS has payment plans for the second part.</div>`
+      : `<div class="callout plain"><strong>For what it's worth:</strong> the late-filing penalty has already hit its cap — it cannot get any bigger. The remaining growth is the slow kind (0.5%/mo plus interest), and filing now starts the path to stopping that too.</div>`}
+    ${est.usedProjectedRate ? `<p class="small muted">Future quarters assume the current ${rules.interest.quarters[rules.interest.last_known_quarter]}% rate continues.</p>` : ""}
+    <p class="small muted">An estimate, not a bill: it assumes no extension, no prior payments, and leaves out interest the IRS also charges on penalties — so the official figure will differ somewhat. The IRS computes the exact amount when you file; penalty relief (including first-time abatement) can reduce it.</p>
+  </div>`;
+});
+
+function renderSources(r) {
+  document.getElementById("sources-block").innerHTML = `
+    <p>Every rate above, verified against its IRS source on <span class="vdate">${esc(r.meta.verified_date)}</span>:</p>
+    <ul>
+      <li><a href="${esc(r.failure_to_file.source)}" rel="noopener">Failure-to-file penalty</a> — 5%/mo capped at 25%, reduced to 4.5% while the late-payment penalty runs; minimum ${money(r.failure_to_file.min_penalty_over_60_days.table[0].amount)} once over 60 days late (returns due after ${esc(r.failure_to_file.min_penalty_over_60_days.table[0].due_from)})</li>
+      <li><a href="${esc(r.failure_to_pay.source)}" rel="noopener">Failure-to-pay penalty</a> — 0.5%/mo capped at 25%</li>
+      <li><a href="${esc(r.interest.source)}" rel="noopener">Quarterly interest rates</a> — federal short-term rate + 3 points, compounded daily; table through ${esc(r.interest.last_known_quarter)}</li>
+    </ul>`;
+}
+</script>
+</body>
+</html>

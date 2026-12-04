@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "verified_date": "2026-12-04",
+    "method": "Each figure below carries its IRS source URL and the date it was checked against that page. Fields marked needs_verification carry claims from secondary or knowledge-based sources and are phrased softly in the UI until verified.",
+    "disclaimer": "Educational estimates based on published IRS rules. Not tax, legal, or accounting advice. No data entered here is transmitted or stored."
+  },
+  "interest": {
+    "basis": "Federal short-term rate plus 3 percentage points, compounded daily",
+    "source": "https://www.irs.gov/payments/quarterly-interest-rates",
+    "verified": "2026-12-04",
+    "note": "Underpayment rate, corporate and non-corporate (applies to individuals). Page last updated 10-Sep-2026; includes 2026-Q4.",
+    "quarters": {
+      "2019Q1": 6, "2019Q2": 6, "2019Q3": 5, "2019Q4": 5,
+      "2020Q1": 5, "2020Q2": 5, "2020Q3": 3, "2020Q4": 3,
+      "2021Q1": 3, "2021Q2": 3, "2021Q3": 3, "2021Q4": 3,
+      "2022Q1": 3, "2022Q2": 4, "2022Q3": 5, "2022Q4": 6,
+      "2023Q1": 7, "2023Q2": 7, "2023Q3": 7, "2023Q4": 8,
+      "2024Q1": 8, "2024Q2": 8, "2024Q3": 8, "2024Q4": 8,
+      "2025Q1": 7, "2025Q2": 7, "2025Q3": 7, "2025Q4": 7,
+      "2026Q1": 7, "2026Q2": 6, "2026Q3": 7, "2026Q4": 7
+    },
+    "last_known_quarter": "2026Q4"
+  },
+  "failure_to_file": {
+    "rate_monthly_pct": 5,
+    "cap_pct": 25,
+    "max_months": 5,
+    "offset_rule": "In months where failure-to-pay also applies, failure-to-file is reduced by the failure-to-pay amount: effectively 4.5% FTF + 0.5% FTP per month for the first five months.",
+    "min_penalty_over_60_days": {
+      "rule": "If more than 60 days late: the lesser of the amount below or 100% of the unpaid tax.",
+      "table": [
+        { "due_from": "2026-01-01", "due_to": null, "amount": 525 },
+        { "due_from": "2025-01-01", "due_to": "2025-12-31", "amount": 510 },
+        { "due_from": "2024-01-01", "due_to": "2024-12-31", "amount": 485 },
+        { "due_from": "2023-01-01", "due_to": "2023-12-31", "amount": 450 },
+        { "due_from": "2020-01-01", "due_to": "2022-12-31", "amount": 435 },
+        { "due_from": "2018-01-01", "due_to": "2019-12-31", "amount": 210 }
+      ]
+    },
+    "charged_on": "Tax required to be shown on the return, minus tax paid on time (withholding, estimated payments) and refundable credits. If that is zero or negative — a refund — the penalty is zero.",
+    "source": "https://www.irs.gov/payments/failure-to-file-penalty",
+    "verified": "2026-12-04",
+    "page_updated": "02-Dec-2026"
+  },
+  "failure_to_pay": {
+    "rate_monthly_pct": 0.5,
+    "cap_pct": 25,
+    "ia_reduced_rate_pct": 0.25,
+    "post_levy_notice_rate_pct": 1.0,
+    "post_levy_trigger": "Rate rises to 1%/month if not paid within 10 days of a notice of intent to levy.",
+    "source": "https://www.irs.gov/payments/failure-to-pay-penalty",
+    "verified": "2026-12-04",
+    "page_updated": "16-Nov-2026"
+  },
+  "due_dates": {
+    "2019": "2020-07-15",
+    "2020": "2021-05-17",
+    "2021": "2022-04-18",
+    "2022": "2023-04-18",
+    "2023": "2024-04-15",
+    "2024": "2025-04-15",
+    "2025": "2026-04-15",
+    "note": "2019 and 2020 federal deadlines were postponed (COVID relief, Notice 2020-23 and IR-2021-59). Refund claim windows run from these postponed dates.",
+    "needs_verification": true,
+    "confidence": "knowledge-based; widely documented IRS postponements"
+  },
+  "refund_claim": {
+    "years": 3,
+    "rule": "A refund (including withholding, estimated payments, and credits such as the Earned Income Credit) must be claimed by filing within 3 years of the return due date. After that, the money is forfeited to the Treasury.",
+    "refund_hold": "The IRS holds current refunds when its records show one or more past-due returns.",
+    "source": "https://www.irs.gov/businesses/small-businesses-self-employed/filing-past-due-tax-returns",
+    "verified": "2026-12-04"
+  },
+  "substitute_for_return": {
+    "what": "If you don't file, the IRS may file a substitute return for you using income reported by employers and banks — with no deductions or credits you may be entitled to, so it usually overstates what you owe.",
+    "notice_sequence": "A proposed SFR assessment arrives as CP2566; the Notice of Deficiency (90-day letter) is CP3219N. Filing your own return is still allowed and the IRS will generally adjust the account to the correct figures.",
+    "deficiency_window_days": 90,
+    "source": "https://www.irs.gov/businesses/small-businesses-self-employed/filing-past-due-tax-returns",
+    "source2": "https://www.irs.gov/individuals/understanding-your-cp3219n-notice",
+    "verified": "2026-12-04"
+  },
+  "six_year_policy": {
+    "claim": "IRS policy generally requires the last six years of returns to be filed to be considered in good standing; enforcement beyond six years requires managerial approval.",
+    "source": "Policy Statement 5-133, Internal Revenue Manual 1.2.1.6.18",
+    "needs_verification": true,
+    "confidence": "secondary — widely cited IRS policy, not restated on the public past-due filing page; UI must phrase softly and recommend professional confirmation"
+  },
+  "payment_plans": {
+    "long_term_online_threshold": 50000,
+    "short_term_online_threshold": 100000,
+    "note": "Online payment-plan eligibility thresholds (combined tax, penalties, interest); returns must be filed first. Apply via the IRS Online Payment Agreement tool.",
+    "source": "https://www.irs.gov/payments/online-payment-agreement-application",
+    "needs_verification": true,
+    "confidence": "knowledge-based; verify against the OPA page before hard-stating"
+  },
+  "transcripts": {
+    "wage_income": "Wage and income records the IRS already has (W-2s, 1099s) are available free: IRS Individual Online Account, or Form 4506-T with box 8 checked.",
+    "get_transcript_url": "https://www.irs.gov/individuals/get-transcript",
+    "source": "https://www.irs.gov/businesses/small-businesses-self-employed/filing-past-due-tax-returns",
+    "verified": "2026-12-04"
+  },
+  "consequences_verified": {
+    "social_security": "Self-employment income never filed is never reported to the Social Security Administration — no credit toward retirement or disability benefits.",
+    "loans": "Lenders and federal student aid require filed returns; approvals are delayed without them.",
+    "collection": "An unpaid assessment can lead to a levy on wages or bank accounts, or a federal tax lien.",
+    "source": "https://www.irs.gov/businesses/small-businesses-self-employed/filing-past-due-tax-returns",
+    "verified": "2026-12-04"
+  }
+}

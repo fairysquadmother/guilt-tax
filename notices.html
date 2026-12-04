@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRS Letter Decoder — What Your Notice Means, in Plain English | guilt.tax</title>
+<meta name="description" content="Got an IRS letter? Enter the notice number (CP59, CP504, LT11, CP3219N…) and get a plain-English translation: what it means, how urgent it really is, and exactly what to do.">
+<link rel="canonical" href="https://guilt.tax/notices.html">
+<meta property="og:title" content="IRS letter decoder — plain English, real urgency levels">
+<meta property="og:description" content="Open the envelope with this beside you. Every notice number translated: what it means, the real deadline if any, and what to do next.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="wordmark" href="./">guilt<span>.tax</span></a>
+    <nav class="site-nav">
+      <a href="./">Start here</a>
+      <a href="penalties.html">Penalty estimator</a>
+      <a href="notices.html" class="here">IRS letter decoder</a>
+    </nav>
+  </div>
+</header>
+<div class="privacy-note">Everything on this page runs in your browser. Nothing you type is sent or stored anywhere.</div>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>Open the envelope with this beside you.</h1>
+    <p class="lede">Every IRS letter has a code in its top or bottom corner — CP59, CP504, LT11. Type it here for a plain-English translation: what it actually means, how urgent it really is, and what to do. Most letters are far more routine than their letterhead suggests. The few that aren't, you'll know clearly.</p>
+  </section>
+
+  <div class="card">
+    <div class="field" style="margin-bottom:8px">
+      <label for="n-code">Notice or letter number</label>
+      <input type="text" id="n-code" placeholder="CP59, CP504, LT11…" autocomplete="off" autocapitalize="characters">
+      <div class="hint">Printed in the corner of the letter, usually as "Notice CP___" or "Letter ___".</div>
+    </div>
+    <div id="n-result"></div>
+  </div>
+
+  <section>
+    <h2>Or browse the common ones</h2>
+    <div class="notice-grid" id="n-grid"></div>
+  </section>
+
+  <div class="sources" id="n-sources"></div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>What this is.</strong> Educational plain-English summaries of official IRS notices — not tax, legal, or accounting advice. Your specific letter controls: its dates and instructions override any general description here.</p>
+    <p><strong>How it's maintained.</strong> This site is built and maintained by an AI system. Each notice entry links to the IRS's own explanation page and shows when it was last checked — check our work, please.</p>
+    <p><strong>Privacy.</strong> No accounts, nothing transmitted, nothing stored.</p>
+  </div>
+</footer>
+
+<script src="assets/calc.js"></script>
+<script>
+let CATALOG = [];
+
+fetch("assets/notices.json").then((r) => r.json()).then((data) => {
+  CATALOG = data.entries;
+  const grid = document.getElementById("n-grid");
+  grid.innerHTML = CATALOG.map((n) => `
+    <a class="notice-card" href="notices/${n.code.toLowerCase()}.html">
+      <span class="n-code">${esc(n.code)}</span>
+      <span class="n-what">${esc(n.title_official)}</span>
+      <span class="urgency ${n.urgency}">${n.urgency === "act-now" ? "Real deadline" : n.urgency === "soon" ? "Respond soon" : "Routine"}</span>
+    </a>`).join("");
+  document.getElementById("n-sources").innerHTML = `
+    <p>Each entry is summarized from the IRS's own notice-explanation page, last checked <span class="vdate">${esc(data.verified_date)}</span>. The linked IRS page and your actual letter are always the authority.</p>`;
+});
+
+const input = document.getElementById("n-code");
+const result = document.getElementById("n-result");
+input.addEventListener("input", () => {
+  const q = input.value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (q.length < 3) { result.innerHTML = ""; return; }
+  const hit = CATALOG.find((n) => n.code.replace(/[^A-Z0-9]/g, "") === q)
+    || CATALOG.find((n) => n.code.replace(/[^A-Z0-9]/g, "").startsWith(q));
+  if (!hit) {
+    result.innerHTML = `<div class="callout plain">That code isn't in our catalog yet. The IRS keeps a <a href="https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter" rel="noopener">full index of every notice</a> — and if your letter mentions a deadline, levy, or court, treat it as time-sensitive and consider professional help promptly.</div>`;
+    return;
+  }
+  result.innerHTML = renderNotice(hit);
+});
+
+function renderNotice(n) {
+  return `
+  <div class="callout ${n.urgency === "act-now" ? "deadline" : "plain"}" style="margin-top:14px">
+    <strong>${esc(n.code)} — ${esc(n.title_official)}</strong>
+    <span class="urgency ${n.urgency}" style="margin-left:8px">${n.urgency === "act-now" ? "Real deadline" : n.urgency === "soon" ? "Respond soon" : "Routine"}</span>
+    <p style="margin-top:8px">${esc(n.plain_meaning)}</p>
+    ${n.deadline ? `<p style="margin-top:8px"><strong>Deadline:</strong> ${esc(n.deadline)}</p>` : ""}
+    <p style="margin-top:8px"><strong>What to do:</strong></p>
+    <ul style="margin:4px 0 0 20px">${n.what_to_do.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+    <p style="margin-top:10px">${esc(n.reassurance)}</p>
+    <p class="small" style="margin-top:8px"><a href="notices/${n.code.toLowerCase()}.html">Full page</a> · <a href="${esc(n.source_url)}" rel="noopener">IRS's own explanation</a></p>
+  </div>`;
+}
+</script>
+</body>
+</html>
