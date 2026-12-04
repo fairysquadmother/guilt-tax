@@ -124,13 +124,16 @@ document.getElementById("est-form").addEventListener("submit", (ev) => {
 
   resultEl.innerHTML = `
   <div class="card result">
-    <p class="muted small">Estimated cost of the unfiled ${esc(year)} return, through today:</p>
-    <div class="big">${money(est.total)} <span class="muted" style="font-size:17px; font-weight:400">on ${money(amt)} unpaid</span></div>
+    <p class="muted small">Estimated balance for the unfiled ${esc(year)} return, if filed and paid today:</p>
+    <div class="big">${money(amt + est.total)}</div>
+    <p class="muted" style="margin-top:2px">${money(amt)} of tax, plus ${money(est.total)} added in penalties and interest</p>
     <table class="breakdown">
+      <tr><td>The tax itself (your estimate)</td><td>${moneyExact(amt)}</td></tr>
       <tr><td>Late-filing penalty${est.minApplied ? " (statutory minimum applied)" : ` — 4.5%/mo × ${est.ftfMonths} month${est.ftfMonths === 1 ? "" : "s"} (caps at 5)`}</td><td>${moneyExact(est.ftf)}</td></tr>
       <tr><td>Late-payment penalty — 0.5%/mo, currently ${est.ftpPct.toFixed(1)}% (caps at 25%)</td><td>${moneyExact(est.ftp)}</td></tr>
       <tr><td>Interest — daily compounding at the IRS quarterly rate</td><td>${moneyExact(est.interest)}</td></tr>
-      <tr class="total"><td>Estimated total added</td><td>${moneyExact(est.total)}</td></tr>
+      <tr><td>Total added by not filing</td><td>${moneyExact(est.total)}</td></tr>
+      <tr class="total"><td>Estimated total balance</td><td>${moneyExact(amt + est.total)}</td></tr>
     </table>
     ${est.ftfStillGrowing
       ? `<div class="callout good"><strong>The part you control today:</strong> the late-filing penalty is still growing and stops the day the return is filed — even if you can't pay anything yet. Filing first, payment second is the standard order, and the IRS has payment plans for the second part.</div>`
